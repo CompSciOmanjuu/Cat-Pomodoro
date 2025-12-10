@@ -1,0 +1,7 @@
+adjust the widths of the wall and desk later to 1000 so it overfills
+    rn just want it to be a smaller dimension so I can get it to look right
+
+
+could separate the cat into its body and its tail
+    tail could be animated separately
+    then the body could be animated by just transforming the current body I have
