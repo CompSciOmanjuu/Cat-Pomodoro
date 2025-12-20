@@ -160,7 +160,7 @@ scene.add(desk);
 // Adding Cat to Scene
 let cat = null;
 const loader = new THREE.TextureLoader();
-loader.load('public/catcat.png', texture => {
+loader.load('public/catcat.PNG', texture => {
   const mat = new THREE.MeshBasicMaterial({
     map: texture,
     transparent: true
@@ -395,6 +395,7 @@ function hideNotification() {
 }
 
 closeNotificationBtn.addEventListener("click", hideNotification);
+
 
 
 
