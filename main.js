@@ -186,6 +186,8 @@ window.addEventListener('resize', () => {
 });
 
 window.addEventListener('mousemove', (e) => {
+  if (!cat) return;
+    
   const x = (e.clientX / window.innerWidth) - 0.5;
   const y = (e.clientY / window.innerHeight) - 0.5;
 
@@ -393,5 +395,6 @@ function hideNotification() {
 }
 
 closeNotificationBtn.addEventListener("click", hideNotification);
+
 
 
